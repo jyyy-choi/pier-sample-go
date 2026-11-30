@@ -35,3 +35,5 @@ func main() {
 	log.Printf("listening on :%s", port)
 	log.Fatal(http.ListenAndServe(":"+port, nil))
 }
+
+// 웹훅 자동 빌드 확인용 (2026-11-30 11:39 KST)
